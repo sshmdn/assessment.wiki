@@ -32,5 +32,5 @@ Chromeでしか動作しません。
 
 [ニコニコ動画](http://www.nicovideo.jp)
 
-![画像](https://www.nnn.ed.nico/)
+![画像](https://cdn.nnn.ed.nico/tenjin_pc/assets/ad/stores-94799e049d737441b96d232ca2b1c81aefe30c06d330f747c4a9b43f5734bfb9.png)
 
