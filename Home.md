@@ -5,7 +5,7 @@
 Chromeでしか動作しません。
 
 ### 診断結果
-[こちら](https://github.com/sshmdn/assessment/wiki/Results)
+[こちら](Results)
 
 # h1
 ## h2
