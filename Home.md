@@ -4,6 +4,9 @@
 ### 制約事項
 Chromeでしか動作しません。
 
+### 診断結果
+[こちら](https://github.com/sshmdn/assessment/wiki/Results)
+
 # h1
 ## h2
 ### h3
